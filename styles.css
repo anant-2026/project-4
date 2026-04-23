@@ -1,0 +1,271 @@
+/* 
+PROJECT 4
+Name: ANANTVIR KAUR SANDHU
+Description: PORTFOLIO WEBSITE
+*/
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+
+body {
+  background-image: url('background.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  min-height: 100vh;
+  color: white;
+  overflow-y: auto;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: -1;
+}
+
+/* Header */
+header {
+  padding: 20px 50px;
+}
+
+header h1 {
+  font-size: 22px;
+  font-weight: 500;
+}
+
+
+nav {
+  position: absolute;
+  top: 30px;
+  right: 50px;
+}
+
+nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: white;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: slateblue;
+}
+
+#content {
+  height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+
+#content div {
+  background: rgba(0, 0, 0, 0.5);
+  padding: 40px 60px;
+  border-radius: 5px;
+}
+
+#content h2 {
+  font-size: 32px;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+
+#content p {
+  font-size: 16px;
+  color: #ddd;
+  max-width: 500px;
+}
+
+footer {
+  margin-top: auto;
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+  bottom: 0;
+  width: 100%;
+  color: #aaa;
+}
+
+main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  text-align: left;
+  padding: 0 50px;
+}
+
+
+main h2 {
+  font-size: 40px;
+  white-space: nowrap;
+}
+
+main h3 {
+  font-size: 20px;
+}
+
+main p {
+  max-width: 400px;
+  font-size: 14px;
+  color: #ddd;
+}
+
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    justify-content: center;
+    padding: 60px;
+}
+
+.profile-image img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+
+    border: 4px solid white;
+}
+
+
+article img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+
+    border: 3px solid white;
+    margin-top: 10px;
+}
+
+#content h3 {
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+}
+
+.services-grid {
+    display: flex;
+    flex-direction: row;
+    justify-content: center; 
+    gap: 30px; 
+    flex-wrap: wrap; 
+    margin-top: 20px;
+}
+
+.contact-me {
+    display: flex;
+    justify-content: center;
+    padding-top: 2px; 
+    padding-bottom: 50px;
+}
+
+.form1{
+   background: #1a1a1a;
+    padding: 20px; 
+    border-radius: 10px;
+    width: 100%;
+    max-width: 500px;
+    color: white;
+}
+
+.form-group {
+    margin-bottom: 10px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid #444;
+    background: #333;
+    color: white;
+    box-sizing: border-box; 
+}
+
+.button-group {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-submit { background-color: #007bff; color: white; }
+.btn-reset { background-color: #6c757d; color: white; }
+
+#navigation {
+    display: flex;            
+    justify-content: flex-end; 
+    gap: 30px;                 
+    padding: 20px;             
+    width: 100%;                
+}
+
+
+.about-card {
+    background: rgba(0, 0, 0, 0.6); 
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+    display: block; 
+}
+
+.about-card h1 {
+    font-size: 14px;
+    border-bottom: 2px solid lightslategrey; 
+    display: inline-block;
+    padding-bottom: 5px;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+.about-card p {
+    line-height: 1.6;
+    font-size: 1.1rem;
+}
+
+.about-img img{
+  width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+
+    border: 4px solid white;
+}
+
+
+.profile-text {
+    display: flex;
+    flex-direction: column; 
+}
